@@ -4264,6 +4264,10 @@ hash = "161d6ad57ed27debb9107d48b0a8de76bc60e41e9d41650efe4bfa080d86e2e8"
 metafile = true
 
 [[files]]
+file = "mods/constructionnpc-0.1.0.jar"
+hash = "ddf933548a0e4d4dfb7affd761bc2812e4c3ef46524717f7e59432a4dbcc1dfb"
+
+[[files]]
 file = "mods/continuity-3-0-0-1-21-neoforge.pw.toml"
 hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
 metafile = true

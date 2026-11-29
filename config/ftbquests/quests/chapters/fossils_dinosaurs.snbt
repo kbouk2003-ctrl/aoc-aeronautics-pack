@@ -4,7 +4,7 @@
 	filename: "fossils_dinosaurs"
 	group: "2E7DE7DF3538D0B0"
 	icon: {
-		id: "ec_ad:lushsaur_egg"
+		id: "unusual_prehistory:fossilized_skull"
 	}
 	id: "211F0C386E6B10B8"
 	images: [ ]
@@ -35,11 +35,10 @@
 				type: "checkmark"
 			}]
 			x: 0.00d
-			y: 0.00d
+			y: 0.30d
 		}
 		{
 			dependencies: ["588126E989FE5DAD"]
-			hide_dependency_lines: true
 			id: "38EBD7ABD9576794"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -52,8 +51,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(unusual_prehistory:common_fossil_bed)item(unusual_prehistory:uncommon_fossil_bed)item(unusual_prehistory:rare_fossil_bed)item(unusual_prehistory:unusual_fossil_bed))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.16d
-			y: -3.00d
+			x: 1.35d
+			y: -0.60d
 		}
 		{
 			dependencies: ["38EBD7ABD9576794"]
@@ -69,8 +68,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(unusual_prehistory:dirt_matrix)item(unusual_prehistory:sand_matrix)item(unusual_prehistory:gravel_matrix)item(unusual_prehistory:mud_matrix)item(unusual_prehistory:red_sand_matrix)item(unusual_prehistory:snow_matrix))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.51d
-			y: -3.00d
+			x: 2.70d
+			y: -0.60d
 		}
 		{
 			dependencies: ["7AAD2D2E87F59D35"]
@@ -86,8 +85,8 @@
 				item: { count: 1, id: "unusual_prehistory:spiral_fossil" }
 				type: "item"
 			}]
-			x: 4.86d
-			y: -3.60d
+			x: 4.05d
+			y: -1.20d
 		}
 		{
 			dependencies: ["196C6B8C73861819"]
@@ -117,8 +116,8 @@
 				item: { count: 1, id: "unusual_prehistory:organic_ooze" }
 				type: "item"
 			}]
-			x: 6.21d
-			y: -3.60d
+			x: 5.40d
+			y: -1.20d
 		}
 		{
 			dependencies: ["1E76576DFEEDC784"]
@@ -137,8 +136,8 @@
 				to_observe: "unusual_prehistory:ammonite"
 				type: "observation"
 			}]
-			x: 7.56d
-			y: -3.60d
+			x: 6.75d
+			y: -1.20d
 		}
 		{
 			dependencies: ["7AAD2D2E87F59D35"]
@@ -154,12 +153,11 @@
 				item: { count: 1, id: "unusual_prehistory:gargantuan_fossil" }
 				type: "item"
 			}]
-			x: 4.86d
-			y: -2.40d
+			x: 4.05d
+			y: 0.00d
 		}
 		{
 			dependencies: ["588126E989FE5DAD"]
-			hide_dependency_lines: true
 			id: "20C8CEC028999859"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -176,8 +174,8 @@
 				item: { count: 1, id: "pelagic_prehistory:ancient_sediment_fossil" }
 				type: "item"
 			}]
-			x: 2.16d
-			y: -0.72d
+			x: 1.35d
+			y: 1.20d
 		}
 		{
 			dependencies: ["20C8CEC028999859"]
@@ -207,8 +205,8 @@
 				item: { count: 1, id: "pelagic_prehistory:fossil" }
 				type: "item"
 			}]
-			x: 3.51d
-			y: -0.72d
+			x: 2.70d
+			y: 1.20d
 		}
 		{
 			dependencies: ["536C6497DBDF9F81"]
@@ -224,8 +222,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(pelagic_prehistory:dunkleosteus_vial)item(pelagic_prehistory:plesiosaurus_vial)item(pelagic_prehistory:pliosaurus_vial)item(pelagic_prehistory:spinosaurus_vial)item(pelagic_prehistory:henodus_vial)item(pelagic_prehistory:lepidotes_vial)item(pelagic_prehistory:cladoselache_vial)item(pelagic_prehistory:shonisaurus_vial))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 4.86d
-			y: -0.72d
+			x: 4.05d
+			y: 1.20d
 		}
 		{
 			dependencies: ["50B6EF6B44D4CDEF"]
@@ -247,8 +245,8 @@
 				item: { count: 1, id: "pelagic_prehistory:infuser" }
 				type: "item"
 			}]
-			x: 6.21d
-			y: -0.72d
+			x: 5.40d
+			y: 1.20d
 		}
 		{
 			dependencies: ["48B3B960BFEB85C3"]
@@ -283,241 +281,8 @@
 				to_observe: "pelagic_prehistory:plesiosaurus"
 				type: "observation"
 			}]
-			x: 7.56d
-			y: -0.72d
-		}
-		{
-			dependencies: ["588126E989FE5DAD"]
-			hide_dependency_lines: true
-			id: "10CA679C3108E992"
-			rewards: [{
-				id: "55AB1477D74691FC"
-				type: "xp"
-				xp: 150
-			}, {
-				exclude_from_claim_all: true
-				id: "5E021AD3C624CC47"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "3A822B49B6D3ACA9"
-				item: { count: 1, id: "ec_ad:guidebook" }
-				type: "item"
-			}]
-			shape: "gear"
-			size: 1.1d
-			tasks: [{
-				id: "4E27561068BA2530"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:archie"
-				type: "observation"
-			}]
-			x: 9.72d
-			y: 0.00d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			hide_dependency_lines: true
-			icon: { id: "ec_ad:therimoss_spawn_egg" }
-			id: "1828C61A52A95B9C"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3308D35C986ADB0C"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "3E9F817A8390B250"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:therimoss"
-				type: "observation"
-			}]
-			x: 11.07d
-			y: -3.60d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			icon: { id: "ec_ad:lushsaur_spawn_egg" }
-			id: "1E44AAC1F1C67836"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "219BC00E5D972DD2"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "4C4D3C47093794BF"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:lushsaur"
-				type: "observation"
-			}]
-			x: 11.07d
-			y: -2.40d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			icon: { id: "ec_ad:coralosaur_spawn_egg" }
-			id: "13456E53C81843AE"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "640AB9830BA5A8FB"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "4C826F951E5B2BE2"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:coralosaur"
-				type: "observation"
-			}]
-			x: 11.07d
-			y: -1.20d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			icon: { id: "ec_ad:obsidiceratops_spawn_egg" }
-			id: "68AD1D7F9A3EC0D7"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3E6B7EF7BC966DAB"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "283497790E238F27"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:obsidiceratops"
-				type: "observation"
-			}]
-			x: 11.07d
-			y: 0.00d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			icon: { id: "ec_ad:sculkraptor_spawn_egg" }
-			id: "5294A259174418A1"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "26825CCA0C7B63DA"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "57A5A321BF2DB7DF"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:sculkraptor"
-				type: "observation"
-			}]
-			x: 11.07d
+			x: 6.75d
 			y: 1.20d
-		}
-		{
-			dependencies: ["5294A259174418A1"]
-			icon: { id: "ec_ad:sculksaur_spawn_egg" }
-			id: "7AF69DA82C2382BF"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "662DEDB12E3B6598"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "1A2E239E633B8F85"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:sculksaur"
-				type: "observation"
-			}]
-			x: 12.42d
-			y: 1.20d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			icon: { id: "ec_ad:chorusoatl_spawn_egg" }
-			id: "654E055EFCBE3682"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "59A7C8F7BD2EF842"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "2D5DB0FD9C9253B1"
-				observe_type: 5
-				timer: 0L
-				to_observe: "ec_ad:chorusoatl"
-				type: "observation"
-			}]
-			x: 11.07d
-			y: 2.40d
-		}
-		{
-			dependencies: ["1828C61A52A95B9C", "1E44AAC1F1C67836"]
-			id: "687993285B2BFB28"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "726B1575FACACFC8"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "222C76C749A689C7"
-				item: { components: { "ftbfiltersystem:filter": "or(item(ec_ad:therimoss_egg)item(ec_ad:lushsaur_egg)item(ec_ad:obsidiceratops_egg)item(ec_ad:chorusoatl_egg)item(ec_ad:sculkraptor_egg))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 12.42d
-			y: -3.60d
-		}
-		{
-			dependencies: ["687993285B2BFB28"]
-			id: "46687AD574E589A0"
-			rewards: [{
-				id: "10E485EE4722362E"
-				type: "xp"
-				xp: 300
-			}, {
-				exclude_from_claim_all: true
-				id: "343BF71EA3C8792D"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "770C2DCEFCEAE15D"
-				item: { count: 16, id: "ec_ad:amber" }
-				type: "item"
-			}]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [{
-				id: "59E94D9A31B2F369"
-				item: { components: { "ftbfiltersystem:filter": "or(item(ec_ad:lushsaur_chestplate)item(ec_ad:coralosaur_chestplate)item(ec_ad:obsidiceratops_chestplate)item(ec_ad:chorusoatl_chestplate)item(ec_ad:sculksaur_chestplate)item(ec_ad:lush_mace)item(ec_ad:chorus_scythe)item(ec_ad:sculk_bow)item(ec_ad:rib_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 13.77d
-			y: -3.60d
-		}
-		{
-			dependencies: ["10CA679C3108E992"]
-			hide_dependency_lines: true
-			id: "1F73488E0E7AE333"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "49B938294196FEC3"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "210504C77DAA91ED"
-				item: { count: 1, id: "ec_ad:amber" }
-				type: "item"
-			}]
-			x: 11.07d
-			y: 3.60d
 		}
 	]
 }

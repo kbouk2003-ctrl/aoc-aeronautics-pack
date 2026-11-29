@@ -1,12 +1,12 @@
 name = "All of Create Aeronautics - Custom"
 author = "xTheAncientOne"
-version = "1.0.30"
+version = "1.0.31"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0d781fab2d4d5c549226f6a14f7a2c429b9e8627df31fddc2329f54b8e5d27ca"
+hash = "42ea7bbc5a0702a64a4015d2f28421dd0e686c3642baa339d6286a386710fe52"
 
 [versions]
 minecraft = "1.21.1"

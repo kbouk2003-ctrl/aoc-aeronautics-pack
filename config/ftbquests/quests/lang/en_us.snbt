@@ -3113,123 +3113,6 @@
 		"Charge it with FE and Time Fluid, then use it on blocks."
 	]
 	chapter.6626E3F046DE9BAF.title: " &bJust Dire Things"
-	quest.588126E989FE5DAD.title: "&6Prehistoric Life"
-	quest.588126E989FE5DAD.quest_subtitle: "Dig up fossils, revive ancient creatures and tame dinosaurs"
-	quest.588126E989FE5DAD.quest_desc: [
-		"Three mods share this chapter: &6Unusual Prehistory&r, &bPelagic Prehistory&r (sea life) and &2Archie's Dinosaurs&r."
-	]
-	quest.38EBD7ABD9576794.title: "Fossil Beds"
-	quest.38EBD7ABD9576794.quest_subtitle: "Found underground in four rarities: common, uncommon, rare and unusual"
-	quest.38EBD7ABD9576794.quest_desc: [
-		"Rarer beds hold rarer creatures. Look for them while caving."
-	]
-	quest.7AAD2D2E87F59D35.title: "Fossil Matrix"
-	quest.7AAD2D2E87F59D35.quest_subtitle: "Matrix blocks hold fossils. Check JEI for how to get them out"
-	quest.7AAD2D2E87F59D35.quest_desc: [
-		"Mine matrix blocks and process them (JEI shows how) to get fossils."
-	]
-	quest.196C6B8C73861819.title: "Spiral Fossil"
-	quest.196C6B8C73861819.quest_subtitle: "An ancient shell, waiting to come back to life"
-	quest.196C6B8C73861819.quest_desc: [
-		"Spiral fossils come from fossil matrix."
-		"Next: the Transmogrifier."
-	]
-	quest.1E76576DFEEDC784.title: "&6Transmogrifier"
-	quest.1E76576DFEEDC784.quest_subtitle: "Turns fossils into living eggs. A Spiral Fossil becomes Ammonite Eggs"
-	quest.1E76576DFEEDC784.quest_desc: [
-		"Put fossils and organic ooze in the Transmogrifier to get eggs."
-	]
-	quest.6A0C1772EA946F4C.title: "Living Fossil"
-	quest.6A0C1772EA946F4C.quest_subtitle: "Hatch and find a living &6Ammonite&r"
-	quest.6A0C1772EA946F4C.quest_desc: [
-		"Hatch ammonite eggs in water and find the creature."
-	]
-	quest.62847191FAFD8FAE.title: "Gargantuan Fossil"
-	quest.62847191FAFD8FAE.quest_subtitle: "Something huge once lived here..."
-	quest.62847191FAFD8FAE.quest_desc: [
-		"A rare find. JEI shows where it comes from."
-	]
-	quest.20C8CEC028999859.title: "&bAncient Sediment"
-	quest.20C8CEC028999859.quest_subtitle: "Sea-floor stone that hides &bPelagic Fossils&r"
-	quest.20C8CEC028999859.quest_desc: [
-		"Ancient Sediment is found on the sea floor. Mine it for fossils."
-	]
-	quest.536C6497DBDF9F81.title: "&bAnalyzer"
-	quest.536C6497DBDF9F81.quest_subtitle: "Analyze fossils to get DNA vials of ancient sea creatures"
-	quest.536C6497DBDF9F81.quest_desc: [
-		"Put Pelagic Fossils in the Analyzer to get DNA vials."
-	]
-	quest.50B6EF6B44D4CDEF.title: "DNA Vials"
-	quest.50B6EF6B44D4CDEF.quest_subtitle: "Each vial holds one species"
-	quest.50B6EF6B44D4CDEF.quest_desc: [
-		"Different fossils give different vials. JEI shows the species."
-	]
-	quest.48B3B960BFEB85C3.title: "&bInfuser"
-	quest.48B3B960BFEB85C3.quest_subtitle: "Infuses vials into eggs or pups"
-	quest.48B3B960BFEB85C3.quest_desc: [
-		"Infuse vials into eggs or pups."
-	]
-	quest.5915C161D8B8A9E0.title: "&bJurassic Ocean"
-	quest.5915C161D8B8A9E0.quest_subtitle: "Bring back a &6Dunkleosteus&r and a &6Plesiosaurus&r"
-	quest.5915C161D8B8A9E0.quest_desc: [
-		"Hatch them in water and find them."
-	]
-	quest.10CA679C3108E992.title: "&2Meet Archie"
-	quest.10CA679C3108E992.quest_subtitle: "Archie knows all about the dinosaurs in this world. Read &6Archie's Guidebook&r"
-	quest.10CA679C3108E992.quest_desc: [
-		"Find Archie and read his Guidebook. It explains every dinosaur."
-	]
-	quest.1828C61A52A95B9C.title: "Therimoss"
-	quest.1828C61A52A95B9C.quest_subtitle: "Found in &2Jungle&r biomes"
-	quest.1828C61A52A95B9C.quest_desc: [
-		"Explore jungles to find one."
-	]
-	quest.1E44AAC1F1C67836.title: "Lushsaur"
-	quest.1E44AAC1F1C67836.quest_subtitle: "Found in &aLush Caves&r"
-	quest.1E44AAC1F1C67836.quest_desc: [
-		"Explore lush caves to find one."
-	]
-	quest.13456E53C81843AE.title: "Coralosaur"
-	quest.13456E53C81843AE.quest_subtitle: "Found in &bWarm Ocean&r biomes"
-	quest.13456E53C81843AE.quest_desc: [
-		"Search warm oceans."
-	]
-	quest.68AD1D7F9A3EC0D7.title: "Obsidiceratops"
-	quest.68AD1D7F9A3EC0D7.quest_subtitle: "Found in &cCrimson Forests&r in the Nether"
-	quest.68AD1D7F9A3EC0D7.quest_desc: [
-		"Search crimson forests in the Nether."
-	]
-	quest.5294A259174418A1.title: "Sculkraptor"
-	quest.5294A259174418A1.quest_subtitle: "Found in the &3Deep Dark&r"
-	quest.5294A259174418A1.quest_desc: [
-		"Search the Deep Dark. Be quiet!"
-	]
-	quest.7AF69DA82C2382BF.title: "&3Sculksaur"
-	quest.7AF69DA82C2382BF.quest_subtitle: "Lurks in &3Ancient Cities&r. Bring friends"
-	quest.7AF69DA82C2382BF.quest_desc: [
-		"Found in Ancient Cities. Very dangerous."
-	]
-	quest.654E055EFCBE3682.title: "Chorusoatl"
-	quest.654E055EFCBE3682.quest_subtitle: "Found in &dThe End&r"
-	quest.654E055EFCBE3682.quest_desc: [
-		"Search the outer End islands."
-	]
-	quest.687993285B2BFB28.title: "Dino Eggs"
-	quest.687993285B2BFB28.quest_subtitle: "Earn a dinosaur's trust to tame it, and collect its eggs"
-	quest.687993285B2BFB28.quest_desc: [
-		"Every dinosaur earns trust differently. Archie's Guidebook explains each one."
-	]
-	quest.46687AD574E589A0.title: "&2Dinosaur Gear"
-	quest.46687AD574E589A0.quest_subtitle: "Craft armor and weapons from what each dinosaur drops"
-	quest.46687AD574E589A0.quest_desc: [
-		"Each dinosaur drops parts for its own armor and weapon."
-	]
-	quest.1F73488E0E7AE333.title: "Amber"
-	quest.1F73488E0E7AE333.quest_subtitle: "Mine amber ore for building blocks and lamps"
-	quest.1F73488E0E7AE333.quest_desc: [
-		"Mine amber ore underground."
-	]
-	chapter.211F0C386E6B10B8.title: " &6Fossils &7\\& &2Dinosaurs"
 	quest.1DF94D340DBB5C04.title: "&2Field Guide"
 	quest.1DF94D340DBB5C04.quest_subtitle: "Find every animal in the world. Each section below is one mod"
 	quest.1DF94D340DBB5C04.quest_desc: [
@@ -3543,4 +3426,66 @@
 		"Expand the Tempad with location cards and chronon power. JEI shows each part."
 	]
 	chapter.68EAC271DD0DA72C.title: " &aExploration"
+	quest.588126E989FE5DAD.title: "&6Prehistoric Life"
+	quest.588126E989FE5DAD.quest_subtitle: "Dig up fossils and revive ancient creatures"
+	quest.588126E989FE5DAD.quest_desc: [
+		"Two mods share this chapter: &6Unusual Prehistory&r and &bPelagic Prehistory&r (sea life)."
+	]
+	quest.38EBD7ABD9576794.title: "Fossil Beds"
+	quest.38EBD7ABD9576794.quest_subtitle: "Found underground in four rarities: common, uncommon, rare and unusual"
+	quest.38EBD7ABD9576794.quest_desc: [
+		"Rarer beds hold rarer creatures. Look for them while caving."
+	]
+	quest.7AAD2D2E87F59D35.title: "Fossil Matrix"
+	quest.7AAD2D2E87F59D35.quest_subtitle: "Matrix blocks hold fossils. Check JEI for how to get them out"
+	quest.7AAD2D2E87F59D35.quest_desc: [
+		"Mine matrix blocks and process them (JEI shows how) to get fossils."
+	]
+	quest.196C6B8C73861819.title: "Spiral Fossil"
+	quest.196C6B8C73861819.quest_subtitle: "An ancient shell, waiting to come back to life"
+	quest.196C6B8C73861819.quest_desc: [
+		"Spiral fossils come from fossil matrix."
+		"Next: the Transmogrifier."
+	]
+	quest.1E76576DFEEDC784.title: "&6Transmogrifier"
+	quest.1E76576DFEEDC784.quest_subtitle: "Turns fossils into living eggs. A Spiral Fossil becomes Ammonite Eggs"
+	quest.1E76576DFEEDC784.quest_desc: [
+		"Put fossils and organic ooze in the Transmogrifier to get eggs."
+	]
+	quest.6A0C1772EA946F4C.title: "Living Fossil"
+	quest.6A0C1772EA946F4C.quest_subtitle: "Hatch and find a living &6Ammonite&r"
+	quest.6A0C1772EA946F4C.quest_desc: [
+		"Hatch ammonite eggs in water and find the creature."
+	]
+	quest.62847191FAFD8FAE.title: "Gargantuan Fossil"
+	quest.62847191FAFD8FAE.quest_subtitle: "Something huge once lived here..."
+	quest.62847191FAFD8FAE.quest_desc: [
+		"A rare find. JEI shows where it comes from."
+	]
+	quest.20C8CEC028999859.title: "&bAncient Sediment"
+	quest.20C8CEC028999859.quest_subtitle: "Sea-floor stone that hides &bPelagic Fossils&r"
+	quest.20C8CEC028999859.quest_desc: [
+		"Ancient Sediment is found on the sea floor. Mine it for fossils."
+	]
+	quest.536C6497DBDF9F81.title: "&bAnalyzer"
+	quest.536C6497DBDF9F81.quest_subtitle: "Analyze fossils to get DNA vials of ancient sea creatures"
+	quest.536C6497DBDF9F81.quest_desc: [
+		"Put Pelagic Fossils in the Analyzer to get DNA vials."
+	]
+	quest.50B6EF6B44D4CDEF.title: "DNA Vials"
+	quest.50B6EF6B44D4CDEF.quest_subtitle: "Each vial holds one species"
+	quest.50B6EF6B44D4CDEF.quest_desc: [
+		"Different fossils give different vials. JEI shows the species."
+	]
+	quest.48B3B960BFEB85C3.title: "&bInfuser"
+	quest.48B3B960BFEB85C3.quest_subtitle: "Infuses vials into eggs or pups"
+	quest.48B3B960BFEB85C3.quest_desc: [
+		"Infuse vials into eggs or pups."
+	]
+	quest.5915C161D8B8A9E0.title: "&bJurassic Ocean"
+	quest.5915C161D8B8A9E0.quest_subtitle: "Bring back a &6Dunkleosteus&r and a &6Plesiosaurus&r"
+	quest.5915C161D8B8A9E0.quest_desc: [
+		"Hatch them in water and find them."
+	]
+	chapter.211F0C386E6B10B8.title: " &6Fossils &7\\& &2Dinosaurs"
 }
